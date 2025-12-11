@@ -1,6 +1,13 @@
 import { Brand, Cta, NavBar } from "./components";
-import { Features, Footer, Header, Possibility, WhatGPT3 } from "./containers";
-import './app.css'
+import {
+  Blog,
+  Features,
+  Footer,
+  Header,
+  Possibility,
+  WhatGPT3,
+} from "./containers";
+import "./app.css";
 
 const App = () => {
   return (
@@ -14,6 +21,7 @@ const App = () => {
       <Features />
       <Possibility />
       <Cta />
+      <Blog />
       <Footer />
     </div>
   );
